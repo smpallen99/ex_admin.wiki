@@ -18,4 +18,4 @@ defmodule MyApp.Authentication do
 end
 ```
 
-For a detailed example of ExAdmin for a system that uses Authentication, take a look at [ExAdmin Contact Demo](http://demo2.exadmin.info).
+For a detailed example of ExAdmin for a system that uses Authentication, take a look at [ExAdmin Contacts Demo](http://demo2.exadmin.info).
