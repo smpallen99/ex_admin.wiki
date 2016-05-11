@@ -4,13 +4,16 @@ _NOTE: This wiki is maintained by the community. As such, it might not be up to 
 
 ## Themes
 * as of `v0.7.4`, a new default layout was introduced. 
-* the old `ActiveAdmin` theme can still be used by [[setting up the ActiveAdmin theme]] 
+* the old `ActiveAdmin` theme can still be used by [[setting up the ActiveAdmin theme]]
+* [[Add a theme selector]]
 
 ## Ecto 2.0 Support
-
 * The `master` branch currently supports Ecto 2.0.
 * The `ecto-1.1` branch and the `v0.7.x` versions support Ecto 1.1
+
 ## FAQ
 * [[How to add ajax toggles index and show pages]]
 * [[How to use the sortable_table_for feature]]
+* [[Add authentication]]
+
 
