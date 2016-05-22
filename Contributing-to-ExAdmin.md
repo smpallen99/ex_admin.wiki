@@ -31,23 +31,27 @@ in order to craft an excellent pull request:
 
 2. Pick a project to interactively see your ExAdmin changes:
 
-* Create your own project or use one of the two working working demos:
-  * [ExAdminDemo](http://demo.exadmin.info) and its source at [ExAdminDemo Github](https://github.com/smpallen99/ex_admin_demo)
-  *  [ContactDemo](http://demo2.exadmin.info) and its source at [ContactDemo Github](https://github.com/smpallen99/contact_demo)
-* Change the :ex_admin dependency in your project to a path directive like
-```elixir
-  def deps do
-    [
-      {:ex_admin, path: "../ex_admin"}
-    ]
-  end
-```
-* Get the new deps and remove the old build dir
-```bash
-mix deps.get ex_admin
-rm -rf build/dev/lib/ex_admin
-```
-* Now your project should be setup to your up your local changes every time you compile your project.
+  * Create your own project or use one of the two working working demos:
+    * [ExAdminDemo](http://demo.exadmin.info/admin) and its source at [ExAdminDemo Github](https://github.com/smpallen99/ex_admin_demo)
+    *  [ContactDemo](http://demo2.exadmin.info/admin) and its source at [ContactDemo Github](https://github.com/smpallen99/contact_demo)
+  * Change the :ex_admin dependency in your project to a path directive like
+
+    ```elixir
+      def deps do
+        [
+          {:ex_admin, path: "../ex_admin"}
+        ]
+      end
+    ```
+
+  * Get the new deps and remove the old build dir
+
+    ```bash
+    mix deps.get ex_admin
+    rm -rf build/dev/lib/ex_admin
+    ```
+    
+  * Now your project should be setup to your up your local changes every time you compile your project.
 
 3. If you cloned a while ago, get the latest changes from upstream, and update your fork:
 
