@@ -32,6 +32,7 @@ in order to craft an excellent pull request:
 2. Pick a project to interactively see your ExAdmin changes:
 
   * Create your own project or use one of the two working working demos:
+
     * [ExAdminDemo](http://demo.exadmin.info/admin) and its source at [ExAdminDemo Github](https://github.com/smpallen99/ex_admin_demo)
     *  [ContactDemo](http://demo2.exadmin.info/admin) and its source at [ContactDemo Github](https://github.com/smpallen99/contact_demo)
   * Change the :ex_admin dependency in your project to a path directive like
