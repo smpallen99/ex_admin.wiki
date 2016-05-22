@@ -29,7 +29,27 @@ in order to craft an excellent pull request:
    git remote add upstream https://github.com/smpallen99/ex_admin
    ```
 
-2. If you cloned a while ago, get the latest changes from upstream, and update your fork:
+2. Pick a project to interactively see your ExAdmin changes:
+
+* Create your own project or use one of the two working working demos:
+  * [ExAdminDemo](http://demo.exadmin.info) and its source at [ExAdminDemo Github](https://github.com/smpallen99/ex_admin_demo)
+  *  [ContactDemo](http://demo2.exadmin.info) and its source at [ContactDemo Github](https://github.com/smpallen99/contact_demo)
+* Change the :ex_admin dependency in your project to a path directive like
+```elixir
+  def deps do
+    [
+      {:ex_admin, path: "../ex_admin"}
+    ]
+  end
+```
+* Get the new deps and remove the old build dir
+```bash
+mix deps.get ex_admin
+rm -rf build/dev/lib/ex_admin
+```
+* Now your project should be setup to your up your local changes every time you compile your project.
+
+3. If you cloned a while ago, get the latest changes from upstream, and update your fork:
 
    ```bash
    git checkout master
@@ -37,7 +57,7 @@ in order to craft an excellent pull request:
    git push
    ```
 
-3. Create a new topic branch (off of `master`) to contain your feature, change,
+4. Create a new topic branch (off of `master`) to contain your feature, change,
    or fix.
 
    **IMPORTANT**: Making changes in `master` is discouraged. You should always
@@ -48,28 +68,28 @@ in order to craft an excellent pull request:
    git checkout -b <topic-branch-name>
    ```
 
-4. Commit your changes in logical chunks. Keep your commit messages organized,
+5. Commit your changes in logical chunks. Keep your commit messages organized,
    with a short description in the first line and more detailed information on
    the following lines. Feel free to use Git's
    [interactive rebase](https://help.github.com/articles/interactive-rebase)
    feature to tidy up your commits before making them public.
 
-5. Make sure all the tests are still passing.
+6. Make sure all the tests are still passing.
 
    ```bash
    mix test
    ```
 
-6. Push your topic branch up to your fork:
+7. Push your topic branch up to your fork:
 
    ```bash
    git push origin <topic-branch-name>
    ```
 
-7. [Open a Pull Request](https://help.github.com/articles/using-pull-requests/)
+8. [Open a Pull Request](https://help.github.com/articles/using-pull-requests/)
     with a clear title and description.
 
-8. If you haven't updated your pull request for a while, you should consider
+9. If you haven't updated your pull request for a while, you should consider
    rebasing on master and resolving any conflicts.
 
    **IMPORTANT**: _Never ever_ merge upstream `master` into your branches. You
