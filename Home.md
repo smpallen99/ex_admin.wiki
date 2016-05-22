@@ -3,7 +3,7 @@ Welcome to the ex_admin wiki!
 _NOTE: This wiki is maintained by the community. As such, it might not be up to date, or be incorrect. Please refer to the [README file](https://github.com/smpallen99/ex_admin/blob/master/README.md) and the [ExAdmin Docs](https://hexdocs.pm/ex_admin) for the official documentation._
 
 ## Contributing to ExAdmin
-* Visit [[Contributing to ExAdmin]] for more information.
+* Visit [Contributing to ExAdmin](https://github.com/smpallen99/ex_admin/blob/master/CONTRIBUTING.md) for more information.
 
 ## Themes
 * as of `v0.7.4`, a new default layout was introduced. 
