@@ -18,5 +18,5 @@ _NOTE: This wiki is maintained by the community. As such, it might not be up to 
 * [[How to add ajax toggles index and show pages]]
 * [[How to use the sortable_table_for feature]]
 * [[Add authentication]]
-* [[How to use a custom templates]]
+* [[How to use custom templates]]
 
