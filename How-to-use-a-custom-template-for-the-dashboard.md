@@ -14,3 +14,20 @@ defmodule Demo.ExAdmin.Dashboard do
   end
 end
 ```
+
+
+Also you could use custom templates at other pages, just use `panel` macro like in an example:
+
+```elixir
+  register_resource Category do
+    show category do
+      panel "ExAdmin Demo" do
+        markup_contents do
+          Phoenix.View.render(Demo.CategoryView, "into.html", [category: category])
+          |> Phoenix.HTML.safe_to_string
+          |> raw
+        end
+      end
+    end
+  end
+```
