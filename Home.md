@@ -20,4 +20,5 @@ _NOTE: This wiki is maintained by the community. As such, it might not be up to 
 * [[Add authentication]]
 * [[Add authorization]]
 * [[How to use custom templates]]
+* [[How to add custom actions]]
 
