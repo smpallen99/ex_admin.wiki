@@ -13,7 +13,7 @@ defmodule MyProject.Admin.ModelController do
   @resource "models"
   use ExAdmin.Web, :resource_controller
 
-  def update(conn, _defn, _params) do
+  def update(conn, defn, _params) do
     resource = conn.assigns.resource
     changeset = apply(defn.resource_model, defn.update_changeset, [resource, params[defn.resource_name]])
     # ...
